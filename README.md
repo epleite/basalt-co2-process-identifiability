@@ -85,3 +85,11 @@ The study intentionally distinguishes fully executable final analyses from earli
 GitHub repository: `https://github.com/epleite/basalt-co2-process-identifiability`
 
 The complete archival package is prepared for a versioned Zenodo deposit. Once the DOI is issued, the manuscript Open Research statement should cite that version DOI together with this repository.
+
+## Laboratory affiliation
+
+This research software is associated with
+[DeepLab — Geophysics Laboratory](https://github.com/DeepLab-Unicamp),
+Institute of Geosciences, University of Campinas (UNICAMP), Brazil.
+
+[Laboratory website](https://www.ige.unicamp.br/geofisica/)
